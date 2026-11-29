@@ -1,7 +1,7 @@
 {
   "name": "nslsolver-mcp",
   "version": "1.0.0",
-  "mcpName": "io.github.NSLSolver/nslsolver-mcp",
+  "mcpName": "com.nslsolver/mcp",
   "description": "MCP server for NSLSolver: let AI agents solve Cloudflare Turnstile, Cloudflare Challenge (cf_clearance), Kasada, Akamai and reCAPTCHA v3 through the NSLSolver API.",
   "keywords": [
     "mcp",

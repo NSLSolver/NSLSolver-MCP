@@ -5,7 +5,7 @@
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server for **[NSLSolver](https://nslsolver.com)**. It lets AI agents (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf and any other MCP client) solve **Cloudflare Turnstile, Cloudflare Challenge (cf_clearance), Kasada, Akamai Bot Manager and reCAPTCHA v3 / Enterprise** while they browse, scrape or test.
 
-<!-- mcp-name: io.github.NSLSolver/nslsolver-mcp -->
+<!-- mcp-name: com.nslsolver/mcp -->
 
 | Tool | Solves | Returns | Avg. time | Price / 1,000 |
 |---|---|---|---|---|
