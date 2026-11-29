@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NSLSolver/nslsolver-mcp",
+  "title": "NSLSolver",
+  "description": "Solve Cloudflare Turnstile, Cloudflare Challenge, Kasada, Akamai and reCAPTCHA v3 for AI agents.",
+  "repository": {
+    "url": "https://github.com/NSLSolver/NSLSolver-MCP",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://nslsolver.com/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "nslsolver-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NSLSOLVER_API_KEY",
+          "description": "Your NSLSolver API key (https://nslsolver.com/dashboard)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

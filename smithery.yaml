@@ -1,0 +1,13 @@
+# https://smithery.ai/docs/build/project-config
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: [apiKey]
+    properties:
+      apiKey:
+        type: string
+        title: NSLSolver API key
+        description: Get one at https://nslsolver.com/dashboard
+  commandFunction: |-
+    (config) => ({ command: 'node', args: ['dist/index.js'], env: { NSLSOLVER_API_KEY: config.apiKey } })

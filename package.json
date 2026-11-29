@@ -1,0 +1,58 @@
+{
+  "name": "nslsolver-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.NSLSolver/nslsolver-mcp",
+  "description": "MCP server for NSLSolver: let AI agents solve Cloudflare Turnstile, Cloudflare Challenge (cf_clearance), Kasada, Akamai and reCAPTCHA v3 through the NSLSolver API.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "captcha",
+    "captcha-solver",
+    "cloudflare-turnstile",
+    "turnstile",
+    "cloudflare",
+    "cf-clearance",
+    "kasada",
+    "akamai",
+    "recaptcha-v3",
+    "web-scraping",
+    "nslsolver"
+  ],
+  "homepage": "https://nslsolver.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NSLSolver/NSLSolver-MCP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NSLSolver/NSLSolver-MCP/issues"
+  },
+  "license": "MIT",
+  "author": "NSLSolver (https://nslsolver.com)",
+  "type": "module",
+  "bin": {
+    "nslsolver-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "5.9.3"
+  }
+}
